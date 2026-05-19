@@ -1,6 +1,6 @@
 {
   "name": "opencvjs-web",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "OpenCV.js for web applications",
   "main": "dist/opencv.js",
   "scripts": {
