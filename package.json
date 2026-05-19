@@ -1,0 +1,35 @@
+{
+  "name": "opencvjs-web",
+  "version": "1.0.0",
+  "description": "OpenCV.js for web applications",
+  "main": "dist/opencv.js",
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0",
+    "prepare": "echo \"Files already built in dist/\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-username/opencvjs-web.git"
+  },
+  "keywords": [
+    "opencv",
+    "computer-vision",
+    "image-processing",
+    "web",
+    "javascript",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/your-username/opencvjs-web/issues"
+  },
+  "homepage": "https://github.com/your-username/opencvjs-web#readme",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
